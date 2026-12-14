@@ -13,6 +13,7 @@ descriptionLong:
 technologies: [ai, huggingface, jupyter, numpy, opencv, pandas, python, pytorch, sklearn]
 tags: [class, competition]
 logo: readme-images/removing_biosignals_169.png
+gif: readme-images/Score-build-up.gif
 screenShoots:
   - readme-images/thumb_nail_169.png
   - readme-images/architecture_169.png
@@ -20,6 +21,7 @@ screenShoots:
   - readme-images/ablation_study_169.png
   - readme-images/removing_biosignals_169.png
   - readme-images/keyframe_example.png_169.png
+  - readme-images/Score-build-up.gif
 date:
   en: Mar 2026
   es: Mar 2026

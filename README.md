@@ -108,6 +108,7 @@ Link: Añade aquí el link a tu dataset
 ## Gallery
 
 <p align="center">
+  <img src="readme-images/Score-build-up.gif" alt="Score build-up" width="48%" />
   <img src="readme-images/thumb_nail_169.png" alt="thumb nail" width="48%" />
   <img src="readme-images/ablation_study_169.png" alt="ablation study" width="48%" />
   <img src="readme-images/architecture_169.png" alt="architecture" width="48%" />
